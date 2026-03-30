@@ -1,0 +1,22 @@
+#!/bin/bash
+
+# Check if JWT is provided
+if [ -z "$1" ]; then
+    echo "Usage: $0 <jwt>"
+    exit 1
+fi
+
+JWT="$1"
+WORDLIST="/usr/share/wordlists/rockyou.txt"
+
+# Check if wordlist exists
+if [ ! -f "$WORDLIST" ]; then
+    echo "Wordlist not found at $WORDLIST"
+    exit 1
+fi
+
+# Run hashcat
+echo "[+] Starting hashcat on JWT..."
+hashcat -a 0 -m 16500 "$JWT" --wordlist "$WORDLIST"
+
+echo "[+] Done"
