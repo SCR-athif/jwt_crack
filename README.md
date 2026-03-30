@@ -21,13 +21,13 @@ A simple Bash script to automate cracking JSON Web Tokens (JWT) using Hashcat an
 
 ## Steps to Activate 🔑
 
-###1: 
+### 1: 
 `git clone https://github.com/SCR-athif/jwt_crack.git`
-###2:
+### 2:
 `cd jwt_crack`
-###3:
+### 3:
 `chmod +x jwt`
-###4:
+### 4:
 `mv jwt /usr/bin`
-###5:
+### 5:
 `jwt <enter yout hash>`
